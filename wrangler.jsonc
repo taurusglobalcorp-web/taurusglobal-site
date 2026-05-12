@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "taurus-global-pages",
+  "compatibility_date": "2026-04-24",
+  "pages_build_output_dir": "."
+  // Optional local-development binding example:
+  // "d1_databases": [
+  //   {
+  //     "binding": "REGISTRY_DB",
+  //     "database_name": "taurus-registry",
+  //     "database_id": "PASTE_YOUR_D1_DATABASE_ID"
+  //   }
+  // ]
+}

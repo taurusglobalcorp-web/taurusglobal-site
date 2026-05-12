@@ -1,0 +1,28 @@
+CLOUDFLARE PAGES + D1 SETUP
+
+1) Create a D1 database in Cloudflare.
+   Suggested name: taurus-registry
+
+2) Run database/schema.sql against that database.
+   You can paste it into the D1 SQL console or use Wrangler.
+
+3) Create a Pages project from this folder using Git integration or Wrangler.
+   Do not use dashboard drag-and-drop for this build because the project includes Pages Functions.
+
+4) In the Pages project, add a D1 binding:
+   Settings > Bindings > Add > D1 database
+   Variable name: REGISTRY_DB
+   Database: choose your taurus-registry database
+
+5) Redeploy the project after adding the binding.
+
+6) Test the registry form on the homepage.
+   Successful submissions are inserted into launch_registry.
+
+7) View collected emails in:
+   Cloudflare Dashboard > Workers & Pages > D1 > your database > launch_registry
+
+Optional local dev:
+- install Wrangler
+- add your D1 database ID into wrangler.jsonc
+- run: npx wrangler pages dev .
